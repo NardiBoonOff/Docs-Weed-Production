@@ -1,5 +1,7 @@
 # Table of contents
 
+## WEED Production
+
 * [Le guide du Phocéen](README.md)
 
 ## Ton installation
