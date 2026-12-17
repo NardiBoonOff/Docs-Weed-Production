@@ -15,6 +15,7 @@ site:
       default: true
       content:
         directory: ./documentation
+        language: fr
     - type: space
       key: space-2
       title: Imported content
