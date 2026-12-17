@@ -10,8 +10,8 @@ site:
       children: []
     - type: space
       key: space-1
-      title: SilkyRP Weed Production
-      path: silkyrp-weed-production
+      title: Weed Production
+      path: weed-production
       default: true
       content:
         directory: ./documentation
