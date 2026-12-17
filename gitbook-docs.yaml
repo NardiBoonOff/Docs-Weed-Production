@@ -8,17 +8,37 @@ site:
       icon: stubber
       draft: true
       children: []
-    - type: space
-      key: space-1
-      title: Weed Production
-      path: weed-production
+    - type: section
+      key: section-1
+      title: SilkyRP Docs
+      path: silkyrp-docs
       default: true
-      content:
-        directory: ./documentation
-        language: fr
-    - type: space
-      key: space-2
-      title: Imported content
-      path: imported-content
-      content:
-        directory: ./imported-content
+      children:
+        - type: space
+          key: space-1
+          title: Weed Production
+          path: weed-production
+          default: true
+          content:
+            directory: ./documentation
+            language: fr
+        - type: space
+          key: space-2
+          title: Imported content
+          path: imported-content
+          content:
+            directory: ./imported-content
+    - type: section
+      key: section-2
+      title: Documentation
+      path: documentation
+      children:
+        - type: space
+          key: space-3
+          title: Weed Production
+          path: weed-production
+          default: true
+          draft: true
+          content:
+            directory: ./documentation
+            language: fr
