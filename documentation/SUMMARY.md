@@ -1,6 +1,6 @@
 # Table of contents
 
-## WEED Production
+### WEED Production
 
 * [Le guide du Phocéen](README.md)
 
