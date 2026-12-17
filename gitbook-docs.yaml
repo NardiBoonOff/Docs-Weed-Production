@@ -7,7 +7,21 @@ site:
       title: Documentations
       icon: stubber
       draft: true
-      children: []
+      children:
+        - type: section
+          key: section-2
+          title: Documentation
+          path: documentation
+          default: true
+          children:
+            - type: space
+              key: space-3
+              title: Weed Production
+              path: weed-production
+              default: true
+              content:
+                directory: ./documentation
+                language: fr
     - type: section
       key: section-1
       title: SilkyRP Docs
@@ -27,17 +41,3 @@ site:
           path: imported-content
           content:
             directory: ./imported-content
-    - type: section
-      key: section-2
-      title: Documentation
-      path: documentation
-      default: true
-      children:
-        - type: space
-          key: space-3
-          title: Weed Production
-          path: weed-production
-          default: true
-          content:
-            directory: ./documentation
-            language: fr
