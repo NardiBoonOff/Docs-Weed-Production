@@ -8,6 +8,7 @@ site:
       path: silkyrp-docs
       description: ""
       icon: stubber
+      default: true
       children:
         - type: space
           key: space-1
@@ -36,7 +37,6 @@ site:
       path: weed-productions
       description: ""
       icon: cannabis
-      default: true
       children:
         - type: space
           key: space-3
