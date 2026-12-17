@@ -9,8 +9,9 @@ site:
       children:
         - type: section
           key: section-2
-          title: Documentation
-          path: documentation
+          title: Weed Production
+          path: weed-production
+          description: ""
           default: true
           children:
             - type: space
