@@ -43,3 +43,11 @@ site:
           path: imported-content
           content:
             directory: ./imported-content
+        - type: space
+          key: space-4
+          title: Test
+          path: weed-production-1
+          draft: true
+          content:
+            directory: ./documentation
+            language: fr
