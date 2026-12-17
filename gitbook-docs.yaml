@@ -12,6 +12,7 @@ site:
           title: Weed Production
           path: weed-production
           description: ""
+          icon: cannabis
           default: true
           children:
             - type: space
