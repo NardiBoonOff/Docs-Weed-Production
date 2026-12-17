@@ -27,6 +27,8 @@ site:
       key: section-1
       title: SilkyRP Docs
       path: silkyrp-docs
+      description: ""
+      icon: stubber
       default: true
       children:
         - type: space
