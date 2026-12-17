@@ -47,7 +47,6 @@ site:
           key: space-4
           title: Test
           path: weed-production-1
-          draft: true
           content:
             directory: ./documentation
             language: fr
