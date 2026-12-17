@@ -11,7 +11,7 @@ site:
         - type: section
           key: section-2
           title: Weed Production
-          path: weed-production
+          path: weed-productions
           description: ""
           icon: cannabis
           children:
