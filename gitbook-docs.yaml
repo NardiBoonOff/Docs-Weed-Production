@@ -2,6 +2,12 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: SilkyRP Docs
   structure:
+    - type: section-group
+      key: section-group-1
+      title: Documentations
+      icon: stubber
+      draft: true
+      children: []
     - type: space
       key: space-1
       title: SilkyRP Weed Production
