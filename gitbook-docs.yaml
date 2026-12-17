@@ -52,3 +52,11 @@ site:
           content:
             directory: ./documentation
             language: fr
+        - type: space
+          key: space-5
+          title: Test
+          path: weed-production-2
+          draft: true
+          content:
+            directory: ./documentation
+            language: fr
