@@ -12,7 +12,6 @@ site:
       key: section-1
       title: SilkyRP Docs
       path: silkyrp-docs
-      default: true
       children:
         - type: space
           key: space-1
@@ -32,6 +31,7 @@ site:
       key: section-2
       title: Documentation
       path: documentation
+      default: true
       children:
         - type: space
           key: space-3
