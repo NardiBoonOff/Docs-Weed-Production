@@ -1,10 +1,10 @@
 # Table of contents
 
-## WEED Production
+### WEED Production
 
 * [Le guide du Phocéen](README.md)
 
-# Ton installation
+## Ton installation
 
 * [Poser ton conteneur](01-poser-ton-conteneur.md)
 * [La tablette](02-la-tablette.md)
@@ -12,14 +12,14 @@
 * [L’atelier](04-latelier.md)
 * [Partager tes installations](05-partager.md)
 
-# Le business
+## Le business
 
 * [Vendre aux passants](06-vendre-aux-passants.md)
 * [Les tournées](07-les-tournees.md)
 * [Clients fidèles et VIP](08-clients-fideles-et-vip.md)
 * [Négocier](09-negocier.md)
 
-# Aller plus loin
+## Aller plus loin
 
 * [Défis, stats et saison](10-defis-stats-et-saison.md)
 * [Ton installation, ton style](11-ton-installation-ton-style.md)
