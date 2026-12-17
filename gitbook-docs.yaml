@@ -2,27 +2,6 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: SilkyRP Docs
   structure:
-    - type: section-group
-      key: section-group-1
-      title: Documentations
-      icon: stubber
-      draft: true
-      children:
-        - type: section
-          key: section-2
-          title: Weed Production
-          path: weed-productions
-          description: ""
-          icon: cannabis
-          children:
-            - type: space
-              key: space-3
-              title: Weed Production
-              path: weed-production
-              default: true
-              content:
-                directory: ./documentation
-                language: fr
     - type: section
       key: section-1
       title: SilkyRP Docs
@@ -49,6 +28,21 @@ site:
           key: space-4
           title: Test
           path: weed-production-1
+          content:
+            directory: ./documentation
+            language: fr
+    - type: section
+      key: section-2
+      title: Weed Production
+      path: weed-productions
+      description: ""
+      icon: cannabis
+      children:
+        - type: space
+          key: space-3
+          title: Weed Production
+          path: weed-production
+          default: true
           content:
             directory: ./documentation
             language: fr
